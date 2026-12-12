@@ -368,7 +368,7 @@ section{padding:56px 0;border-top:1px solid var(--line);scroll-margin-top:80px;}
       <h2 class="sec-title">Featured Work</h2>
       <span class="sec-num">03</span>
     </div>
-    <p class="sec-intro">Two clinical decision-support tools — one for continuous patient monitoring, one for skin lesion triage — both built around the same idea: surface the right risk signal, explain it, and get it to the right person fast.</p>
+    <p class="sec-intro">Clinical decision support, movement research, lab automation and hospital robotics. CarePriority and MelaninBlind are research prototypes, not medical devices.</p>
 
     <!-- CarePriority -->
     <div class="proj">
@@ -423,6 +423,67 @@ section{padding:56px 0;border-top:1px solid var(--line);scroll-margin-top:80px;}
         <span class="flow-step">Lesion characterization</span><span class="flow-arrow">→</span>
         <span class="flow-step">Triage-support output</span><span class="flow-arrow">→</span>
         <span class="flow-step">Referral guidance</span>
+      </div>
+    </div>
+
+    <!-- Muscle sensor research -->
+    <div class="proj">
+      <div class="proj-top">
+        <div>
+          <div class="proj-kicker">EMG &amp; Motion Capture Research</div>
+          <div class="proj-name">Muscle Sensor Research</div>
+        </div>
+        <div class="proj-links">
+          <a class="proj-link" href="https://github.com/anumbme/muscle-afferent-estimation" target="_blank" rel="noopener">Code on GitHub &#8599;</a>
+        </div>
+      </div>
+      <p class="proj-desc">A Python pipeline that estimates the nerve signals muscles send about their length and speed, from motion capture and surface EMG. It processes one recorded session about 400 times faster than real time. The work also estimates where the remaining delay of a real-time system would come from.</p>
+
+      <div class="proj-foot-label">Pipeline</div>
+      <div class="proj-flow">
+        <span class="flow-step">Motion capture + EMG</span><span class="flow-arrow">&rarr;</span>
+        <span class="flow-step">Elbow angle</span><span class="flow-arrow">&rarr;</span>
+        <span class="flow-step">Muscle length &amp; speed</span><span class="flow-arrow">&rarr;</span>
+        <span class="flow-step">Estimated nerve signals</span>
+      </div>
+    </div>
+
+    <!-- eLabFTW automation -->
+    <div class="proj">
+      <div class="proj-top">
+        <div>
+          <div class="proj-kicker">Lab Automation</div>
+          <div class="proj-name">Safety Documents for eLabFTW</div>
+        </div>
+      </div>
+      <p class="proj-desc">A Python tool that matches chemical safety documents to the right entry in a digital lab notebook, using the CAS number and the name. Uncertain matches go to a person for review instead of being uploaded.</p>
+
+      <div class="proj-foot-label">Workflow</div>
+      <div class="proj-flow">
+        <span class="flow-step">Read documents</span><span class="flow-arrow">&rarr;</span>
+        <span class="flow-step">Match CAS number + name</span><span class="flow-arrow">&rarr;</span>
+        <span class="flow-step">Human review</span><span class="flow-arrow">&rarr;</span>
+        <span class="flow-step">Upload &amp; verify</span>
+      </div>
+    </div>
+
+    <!-- Hospital robotics -->
+    <div class="proj">
+      <div class="proj-top">
+        <div>
+          <div class="proj-kicker">Team Project &middot; VRS &times; ZHAW</div>
+          <div class="proj-name">Hospital Robotics Adoption</div>
+        </div>
+      </div>
+      <p class="proj-desc">A framework that helps hospitals and care homes choose and evaluate service robots, based on staff surveys, interviews and an expert meeting. The project also looked at robot logs to understand why a robot stops when nobody is in its way.</p>
+
+      <div class="proj-foot-label">Framework</div>
+      <div class="proj-flow">
+        <span class="flow-step">Adoption map</span><span class="flow-arrow">&rarr;</span>
+        <span class="flow-step">Workflow selection</span><span class="flow-arrow">&rarr;</span>
+        <span class="flow-step">Evidence scorecard</span><span class="flow-arrow">&rarr;</span>
+        <span class="flow-step">Case study</span><span class="flow-arrow">&rarr;</span>
+        <span class="flow-step">Recommendations</span>
       </div>
     </div>
   </section>
